@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bug Report Template (Markdown) for GitHub Issues, Jira and Linear</title>
+<meta name="description" content="A free, copy-paste bug report template in Markdown with a filled-in example, for GitHub issues, Jira and Linear.">
+<style>
+body{font:17px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;color:#1f2328}
+h1{font-size:2rem;line-height:1.25}h2{margin-top:1.8em}pre{background:#f6f8fa;border:1px solid #d0d7de;border-radius:8px;padding:14px;overflow:auto;font-size:14px}
+a{color:#0969da}footer{margin-top:3em;font-size:.9rem;color:#57606a}
+</style>
+</head>
+<body>
+<h1>Bug Report Template (Markdown)</h1>
+<p>Copy this into a GitHub issue, a Jira ticket or a Linear task. Every field is there because a developer asked for it at least once. Delete what does not apply.</p>
+
+<h2>The template</h2>
+<pre>## Summary
+&lt;one sentence: what is broken, where&gt;
+
+## Steps to reproduce
+1.
+2.
+3.
+
+## Expected result
+
+## Actual result
+
+## Recording
+&lt;link to a 30-60 second screen recording&gt;
+
+## Environment
+- Browser / version:
+- OS:
+- App version / commit:
+- Account type / role:
+- URL:
+
+## Console or network errors
+```
+&lt;paste here&gt;
+```
+
+## Severity
+blocker | major | minor | trivial
+
+## Notes
+&lt;how often it happens, workaround, first seen&gt;</pre>
+
+<h2>A filled-in example</h2>
+<pre>## Summary
+Saving the profile shows an endless spinner; the new name is not stored.
+
+## Steps to reproduce
+1. Log in as a free-plan user
+2. Open Settings &gt; Profile
+3. Change "Display name" to "Sam Lee"
+4. Click Save
+
+## Expected result
+A "Saved" message, and the new name shows in the header.
+
+## Actual result
+The Save button spins forever. After a refresh the old name is back.
+
+## Recording
+https://example.com/your-recording-link
+
+## Environment
+- Chrome 131, Windows 11
+- App v2.14.0
+- Free plan, role: member
+- /settings/profile
+
+## Console or network errors
+PATCH /api/profile 500 (Internal Server Error)
+
+## Severity
+major</pre>
+
+<h2>Why the recording field matters</h2>
+<p>Text steps get misread. A short recording shows the order of clicks, timing problems, and messages that disappear in a second. Keep the DevTools console open while you record, start one step before the bug, and stop right after it. We record ours with <a href="https://recbeam.com/">RecBeam</a>, a free Chrome extension that records the screen, camera and voice and gives you a share link when you stop.</p>
+<p>More on writing reports developers can act on: <a href="https://recbeam.com/blog/how-to-write-a-bug-report/">how to write a bug report</a>, <a href="https://recbeam.com/blog/bug-report-examples/">bug report examples</a>, and <a href="https://recbeam.com/bug-reporting/">video bug reporting with RecBeam</a>.</p>
+
+<footer>Template by the <a href="https://recbeam.com/">RecBeam</a> team. Free to copy and adapt.</footer>
+</body>
+</html>
